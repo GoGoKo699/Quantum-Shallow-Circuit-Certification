@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: b1e039e560dfd4e1b90f351f0115196381dd8083
+      CAPTURE_REVISION: ac07925fee93918337963ced6a63ab72ffef4341
     steps:
       - name: Check out the validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -50,14 +50,17 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
-          node verification/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$RUNNER_TEMP/hosted-math-first" || {
-            status=$?
-            if test -f "$RUNNER_TEMP/hosted-math-first/hosted-report.json" && grep -Eq 'HTTP (502|503|504)' "$RUNNER_TEMP/hosted-math-first/hosted-report.json"; then
-            node verification/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$RUNNER_TEMP/hosted-math" --resume-from "$RUNNER_TEMP/hosted-math-first"
-            else
-              exit "$status"
-            fi
-          }
+          previous=""
+          for attempt in $(seq 1 8); do
+            output="$RUNNER_TEMP/hosted-math/attempt-$attempt"
+            args=(--root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$output")
+            if [[ -n "$previous" ]]; then args+=(--resume-from "$previous"); fi
+            if node verification/hosted_math/capture_hosted_math.cjs "${args[@]}"; then exit 0; else status=$?; fi
+            report="$output/hosted-report.json"
+            if ! test -f "$report" || ! grep -Eq 'transport_failure:.*HTTP (502|503|504)' "$report"; then exit "$status"; fi
+            previous="$output"
+          done
+          exit "$status"
       - name: Retain the actual captures and comparison reports
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -65,7 +68,6 @@ jobs:
           name: hosted-math-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
           path: |
             ${{ runner.temp }}/hosted-math
-            ${{ runner.temp }}/hosted-math-first
             ${{ runner.temp }}/hosted-probe-readme
             ${{ runner.temp }}/hosted-probe-proof
           if-no-files-found: error
