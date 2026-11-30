@@ -236,7 +236,7 @@ Read the [two-qubit example](README.md) for the physical experiment and the [Wat
 
 **Understanding.** Use channel telescoping to bound near-null mismatches after several calls. Compare an acceptance threshold for this stable coherent offset with the assumptions on trusted preparation and readout.
 
-**Connection.** Revisit the certainty of M02 and the budget of M22 under a different null promise. [Scope](../science/scope.md)
+**Connection.** Revisit the certainty of M02 and the budget of M22. For a detector that flips each terminal bit independently, count the full record when using the preparation bases, then explain why repeated settings with separate output axes retain a signed signal. [Scope](../science/scope.md) · [Noisy readout](../science/noisy-readout.md)
 
 ### M30 · Explain when forward replay helps
 
@@ -244,4 +244,4 @@ Read the [two-qubit example](README.md) for the physical experiment and the [Wat
 
 **Understanding.** Explain the full chain from finite causal support to an observable return signal, from eigenphase gaps to amplification, and from stopped transcripts to optimality. State what the fixed-depth and stable-unitary assumptions buy and what the finite checks can corroborate.
 
-**Connection.** Synthesize M12, M16, M22 and M27–M29 into a complete experimental and mathematical account. [Model](../science/model.md) · [Verification](../verification/README.md)
+**Connection.** Synthesize M12, M16, M22 and M27–M29 into a complete experimental and mathematical account. Explain the role of an original light cone in the imperfect-report test, and why a shallow-unitary call and a copy of a known state are different resources. [Model](../science/model.md) · [Verification](../verification/README.md)

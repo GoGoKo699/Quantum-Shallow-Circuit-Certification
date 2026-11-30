@@ -23,4 +23,5 @@ The second sign returns with certainty. The first sign changes with probability 
 - [Forward-only experiment and query budget](../science/forward-test.md)
 - [Why adaptive experiments need the same order of calls](../science/lower-bound.md)
 - [Scope, known targets and near-identity tolerance](../science/scope.md)
+- [Certification with imperfect detector reports](../science/noisy-readout.md)
 - [Reproduce the finite checks](../verification/README.md)

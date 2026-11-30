@@ -9,6 +9,7 @@ The problem is to certify an unknown shallow circuit from device calls. Diamond 
 | Why do forward repetitions help, and how do we run the test? | [Forward test](forward-test.md) |
 | Why can arbitrary adaptive probes do no better at this call budget? | [Lower bound](lower-bound.md) |
 | How do tolerance and the depth promise change the result? | [Scope](scope.md) |
+| What changes when detector reports can flip? | [Noisy readout](noisy-readout.md) |
 | Which tools and access models are inherited from earlier work? | [Related work](related-work.md) |
 
 ## Worked example
