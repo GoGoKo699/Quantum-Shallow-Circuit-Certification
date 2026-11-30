@@ -20,7 +20,7 @@ Keep the individual reported mismatch bits long enough to count them. Let $`H`$ 
 ```math
 \begin{aligned}
 \mathbb E[H\mid X_1,\ldots,X_B]&=Bnq+s\sum_j W_j,\\
-\operatorname{Var}(H\mid X_1,\ldots,X_B)&=Bnv.
+\mathrm{Var}(H\mid X_1,\ldots,X_B)&=Bnv.
 \end{aligned}
 ```
 
@@ -57,7 +57,7 @@ Write $`C`$ for the covariance matrix of one recorded vector at the fixed settin
 ```math
 \begin{aligned}
 \mathbb E Z&=M^2 S,\\
-\operatorname{Var}(Z)&=M^2\operatorname{Tr}(C^2)+2M^3\delta^{\mathsf T}C\delta.
+\mathrm{Var}(Z)&=M^2\mathrm{Tr}(C^2)+2M^3\delta^{\mathsf T}C\delta.
 \end{aligned}
 ```
 
@@ -94,7 +94,7 @@ For real coefficients $`x_i`$, let $`L_x=\sum_i x_i Q_i`$. The ideal measurement
 
 ```math
 \begin{aligned}
-\sqrt{\operatorname{Var}_{U^r\psi}(L_x)}
+\sqrt{\mathrm{Var}_{U^r\psi}(L_x)}
 &\le \|(L_x-\mu_0)U^r|\psi\rangle\|\\
 &\le \|x\|_2+\|[L_x,U^r]\|_\infty,\\
 \|[L_x,U^r]\|_\infty
@@ -105,7 +105,7 @@ For real coefficients $`x_i`$, let $`L_x=\sum_i x_i Q_i`$. The ideal measurement
 
 The first inequality evaluates the second moment around $`\mu_0`$ instead of the true mean. The second uses the commutator and the last line uses telescoping and Cauchy–Schwarz. Since $`F\le16\chi p_{\rm Bell}`$ in the short-replay regime, the variance is at most a depth-dependent constant times $`\|x\|_2^2`$. For $`r=1`$ at any $`p_{\rm Bell}`$, variances of weighted sums within each of the $`\chi`$ cone colors add by independence. Cauchy–Schwarz across colors bounds the total weighted variance by $`\chi\|x\|_2^2`$.
 
-The independent sign flips give $`C=s^2 C_{\rm ideal}+(1-s^2)I_n`$, as follows from their conditional means and variances given the ideal bits. Thus $`\|C\|_\infty=O_h(1)`$ in both cases, uniformly over settings, and $`\operatorname{Var}(Z)=O_h(nM^2+M^3S)`$. Under identity the covariance is bounded at every replay length because the output stays product.
+The independent sign flips give $`C=s^2 C_{\rm ideal}+(1-s^2)I_n`$, as follows from their conditional means and variances given the ideal bits. Thus $`\|C\|_\infty=O_h(1)`$ in both cases, uniformly over settings, and $`\mathrm{Var}(Z)=O_h(nM^2+M^3S)`$. Under identity the covariance is bounded at every replay length because the output stays product.
 
 ### Choosing the replay length and charging every report
 
