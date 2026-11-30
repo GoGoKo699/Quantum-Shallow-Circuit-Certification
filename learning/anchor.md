@@ -25,4 +25,6 @@ Watrous uses unnormalized Schatten norms in the general linear-algebra discussio
 3. Convert the comparison into random product preparations and single-qubit measurements. Charge the number of forward calls and count fresh preparations, readouts and coherent calls per run separately. [Circuit procedure](../science/forward-test.md)
 4. Compare the full classical transcripts of adaptive schemes. A hidden, fixed pattern of signs supplies hard alternatives, and stopping the likelihood ratio controls how conditioning on previous outcomes affects the comparison. [Converse](../science/lower-bound.md)
 
+5. Use Watrous §§1.2.2 and 2.3.1 to separate Born probabilities from a classical detector channel. Compare the signed local expectation under the two hypotheses, square it with independent groups of runs, and use complete transcripts to bound what adaptive detector choices reveal. [Noisy readout](../science/noisy-readout.md)
+
 Continue through the [milestone map](milestones.md) or return to the [worked example](README.md).
