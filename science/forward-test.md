@@ -19,14 +19,14 @@ For any unitary $`M=\sum_P m_P P`$, the probability that the entire measured str
 
 ```math
 \mathbb E_\psi |\langle\psi|M|\psi\rangle|^2
-=\sum_P 3^{-\operatorname{wt}(P)}|m_P|^2.
+=\sum_P 3^{-\mathrm{wt}(P)}|m_P|^2.
 ```
 
 For one wire, the Pauli expectation is its chosen sign for its chosen axis, zero for the other two axes, and one for the identity. In the expectation of a product of two Pauli terms, differing local labels average to zero and equal nonidentity labels contribute $`1/3`$. Independence across wires proves the identity. In particular, the failure probability $`f(M)`$ obeys
 
 ```math
 \tfrac23 (1-|\tau(M)|^2)\le f(M)\le 1-|\tau(M)|^2,
-\qquad \tau(M)=2^{-n}\operatorname{Tr}(M).
+\qquad \tau(M)=2^{-n}\mathrm{Tr}(M).
 ```
 
 This comparison applies to $`M=U^r`$ even if the depth of the repeated circuit grows with $`r`$.

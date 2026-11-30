@@ -14,7 +14,7 @@ The educational anchor is John Watrous, *The Theory of Quantum Information* (Cam
 
 ## Conventions
 
-Watrous writes the Choi operator using an unnormalized maximally entangled vector. Here the normalized vector $`\lvert\Phi\rangle`$ is a product of $`n`$ Bell pairs, so the corresponding Choi state has trace one. The probability of the all-identity Bell label after applying $`U`$ is the squared modulus of $`\operatorname{Tr}(U)/2^n`$. That observable is an average signal. The diamond norm, denoted $`\lVert\cdot\rVert_\diamond`$ here, takes a supremum and is unhalved. In particular, its maximum value between channels is two.
+Watrous writes the Choi operator using an unnormalized maximally entangled vector. Here the normalized vector $`\lvert\Phi\rangle`$ is a product of $`n`$ Bell pairs, so the corresponding Choi state has trace one. The probability of the all-identity Bell label after applying $`U`$ is the squared modulus of $`\mathrm{Tr}(U)/2^n`$. That observable is an average signal. The diamond norm, denoted $`\lVert\cdot\rVert_\diamond`$ here, takes a supremum and is unhalved. In particular, its maximum value between channels is two.
 
 Watrous uses unnormalized Schatten norms in the general linear-algebra discussion. In the spectral-moment step here, a normalized $`p`$-norm is the $`p`$th root of the mean of the singular values raised to power $`p`$. For a normal operator, the fourth power of its normalized Schatten 4-norm is the expected fourth power of the modulus of a uniformly sampled eigenvalue. [Model](../science/model.md) · [Forward test](../science/forward-test.md)
 

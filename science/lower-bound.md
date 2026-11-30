@@ -72,7 +72,7 @@ The last sum is a null expectation of a sum along the actual path. There, $`m(x)
 To recover the original transcript distance, consider a stopped prefix with masses $`p=P_0(x)`$ and $`r=P_s(x)`$. The extra total variation revealed by untruncating its descendants is at most $`\min(p,r)`$. At a stopped prefix, $`r>4p`$ gives $`\min(p,r)=p\leq(\sqrt r-\sqrt p)^2`$. Thus, putting $`H_s^2=H^2(P_0^{\rm stop},P_s^{\rm stop})`$,
 
 ```math
-\mathbb E_s\,\operatorname{TV}(P_0,P_s)
+\mathbb E_s\,\mathrm{TV}(P_0,P_s)
 \leq \mathbb E_s(H_s+H_s^2)
 \leq \sqrt{2qLT}+2qLT.
 ```

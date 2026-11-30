@@ -4,7 +4,7 @@ The proof uses a Bell measurement to define a probability distribution on Pauli 
 
 ## From worst-case error to a Bell signal
 
-Write $`\tau(A)=2^{-n}\operatorname{Tr}(A)`$ and $`\|A\|_q=\tau(|A|^q)^{1/q}`$ for normalized Schatten norms with finite $`q`$. The operator norm is $`\|A\|_\infty`$. Expand the unknown unitary as $`U=\sum_P u_P P`$ in the Hermitian Pauli basis with $`u_P=\tau(PU)`$. For $`n`$ Bell pairs with $`U`$ applied to one half of each, the Bell outcome on each pair labels the corresponding Pauli. The string $`P`$ has probability $`|u_P|^2`$ because the Pauli-transformed maximally entangled states form an orthonormal basis. Let $`W`$ be the weight of this string, $`p_i`$ the probability of a nonidentity label at site $`i`$, and
+Write $`\tau(A)=2^{-n}\mathrm{Tr}(A)`$ and $`\|A\|_q=\tau(|A|^q)^{1/q}`$ for normalized Schatten norms with finite $`q`$. The operator norm is $`\|A\|_\infty`$. Expand the unknown unitary as $`U=\sum_P u_P P`$ in the Hermitian Pauli basis with $`u_P=\tau(PU)`$. For $`n`$ Bell pairs with $`U`$ applied to one half of each, the Bell outcome on each pair labels the corresponding Pauli. The string $`P`$ has probability $`|u_P|^2`$ because the Pauli-transformed maximally entangled states form an orthonormal basis. Let $`W`$ be the weight of this string, $`p_i`$ the probability of a nonidentity label at site $`i`$, and
 
 ```math
 p=\Pr(W>0)=1-|\tau(U)|^2.
@@ -58,7 +58,7 @@ For each color let $`W_c`$ count its nonidentity outcomes, adding empty color cl
 Define $`A_h=3^{\chi_h}-1`$, $`p_*=1/[4(A_h+1)]`$, and assume $`0\lt p\le p_*`$. At $`t=\log 3`$, the preceding expression is at most $`e^{2A_h p}\le 1+4A_h p`$. Hence, defining
 
 ```math
-F=\sum_{P\ne I}3^{\operatorname{wt}(P)/2}u_P P,
+F=\sum_{P\ne I}3^{\mathrm{wt}(P)/2}u_P P,
 \qquad \|F\|_2^2=\mathbb E 3^W-(1-p)\le (1+4A_h)p,
 ```
 
