@@ -1,6 +1,6 @@
 # A forward-only certification circuit
 
-Consider the [identity test](model.md) for a fixed unknown $`n`$-qubit unitary circuit of promised depth at most $`h`$. The separation parameter is $`0<\varepsilon\le 1`$, and a coherent block may use at most $`L\ge 1`$ device calls. A far device has unhalved diamond distance at least $`\varepsilon`$ from the identity channel.
+Consider the [identity test](model.md) for a fixed unknown $`n`$-qubit unitary circuit of promised depth at most $`h`$. The separation parameter is $`0\lt \varepsilon\le 1`$, and a coherent block may use at most $`L\ge 1`$ device calls. A far device has unhalved diamond distance at least $`\varepsilon`$ from the identity channel.
 
 ## Prepare, repeat, measure
 
@@ -48,9 +48,9 @@ For every $`\phi\in[0,\pi/2]`$ and integer $`K\ge1`$, a uniform random repeat co
 \qquad c_0=\frac{4}{81\pi^2}.
 ```
 
-If $`K\phi\le1`$, the lower bound follows from $`\sin x\ge 2x/\pi`$ on $`[0,\pi/2]`$ and $`\sum_{r=1}^K r^2\ge K^3/3`$. If $`1<K\phi\le\pi`$ and $`K\ge 2`$, apply the same argument to the first $`\lfloor K/2\rfloor\ge K/3`$ terms, keeping $`K`$ in the denominator. When $`K=1`$, the sine inequality covers the whole domain. Finally, if $`K\phi>\pi`$, the geometric series for $`\sum_r e^{2ir\phi}`$ bounds its absolute mean by $`1/(K\sin\phi)\le \pi/(2K\phi)<1/2`$, so the sine-squared mean is at least one quarter.
+If $`K\phi\le1`$, the lower bound follows from $`\sin x\ge 2x/\pi`$ on $`[0,\pi/2]`$ and $`\sum_{r=1}^K r^2\ge K^3/3`$. If $`1\lt K\phi\le\pi`$ and $`K\ge 2`$, apply the same argument to the first $`\lfloor K/2\rfloor\ge K/3`$ terms, keeping $`K`$ in the denominator. When $`K=1`$, the sine inequality covers the whole domain. Finally, if $`K\phi>\pi`$, the geometric series for $`\sum_r e^{2ir\phi}`$ bounds its absolute mean by $`1/(K\sin\phi)\le \pi/(2K\phi)\lt 1/2`$, so the sine-squared mean is at least one quarter.
 
-Write $`p=1-|\tau(U)|^2`$. For $`0<p\le p_*`$, [the locality proof](locality.md#from-a-bell-signal-to-many-separated-eigenphase-pairs) gives $`|\lambda-\lambda'|^2\ge p`$ on at least an $`\alpha_h`$ fraction of eigenvalue pairs. Those pairs have $`\phi\ge\sqrt p/2`$. The uniform branch, the spectral identity, and the Pauli return comparison then give unconditional block failure probability at least $`(c_0\alpha_h/6)\min\{K^2p,1\}`$, including the probability of choosing that branch. For $`p>p_*`$, the explicit one-pass branch alone gives at least $`p_*/3`$. Thus with $`q_h=\min\{p_*/3,c_0\alpha_h/6\}`$, the block rejects with probability at least
+Write $`p=1-|\tau(U)|^2`$. For $`0\lt p\le p_*`$, [the locality proof](locality.md#from-a-bell-signal-to-many-separated-eigenphase-pairs) gives $`|\lambda-\lambda'|^2\ge p`$ on at least an $`\alpha_h`$ fraction of eigenvalue pairs. Those pairs have $`\phi\ge\sqrt p/2`$. The uniform branch, the spectral identity, and the Pauli return comparison then give unconditional block failure probability at least $`(c_0\alpha_h/6)\min\{K^2p,1\}`$, including the probability of choosing that branch. For $`p>p_*`$, the explicit one-pass branch alone gives at least $`p_*/3`$. Thus with $`q_h=\min\{p_*/3,c_0\alpha_h/6\}`$, the block rejects with probability at least
 
 ```math
 q_h\min\{K^2p,1\}

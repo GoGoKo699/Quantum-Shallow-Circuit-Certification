@@ -13,7 +13,7 @@ The problem is to certify an unknown shallow circuit from device calls. Diamond 
 
 ## Worked example
 
-Suppose the device applies the same coherent rotation to four qubits, with unitary $`U=\bigotimes_{i=1}^4 e^{iaZ_i}`$ where $`0<a\le\pi/8`$. The balanced superposition of all-zero and all-one basis strings acquires opposite phases on its two components. It certifies an unhalved diamond error $`2\sin(4a)`$, which is of order $`a`$ at fixed width. More generally this phase accumulation is linear in the width for small total angle.
+Suppose the device applies the same coherent rotation to four qubits, with unitary $`U=\bigotimes_{i=1}^4 e^{iaZ_i}`$ where $`0\lt a\le\pi/8`$. The balanced superposition of all-zero and all-one basis strings acquires opposite phases on its two components. It certifies an unhalved diamond error $`2\sin(4a)`$, which is of order $`a`$ at fixed width. More generally this phase accumulation is linear in the width for small total angle.
 
 For one random product state, a $`Z`$ preparation always returns its sign. Either transverse basis fails with probability $`\sin^2(ra)`$ after $`r`$ calls. Independent basis choices and independent sites give an all-return probability of
 

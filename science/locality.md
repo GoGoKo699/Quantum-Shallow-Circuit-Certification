@@ -12,7 +12,7 @@ p=\Pr(W>0)=1-|\tau(U)|^2.
 
 Put $`k_h=2^h`$ and $`\chi_h=k_h(k_h-1)+1`$. A backward light cone for a single output wire contains at most $`k_h`$ input wires. Any given input wire lies in at most $`k_h`$ output cones by the forward light cone bound. Thus the graph that connects intersecting backward cones has maximum degree at most $`k_h(k_h-1)`$ and can be colored with $`\chi_h`$ colors. Within a color the Bell failure indicators are mutually independent. To see this, conjugate each output Bell projector by $`U\otimes I`$. It then acts on its system input cone and the reference at its own site. Enlarging its support to the full input Bell pairs at those sites gives disjoint pair sets for a color. The input is a product over pairs, so every joint probability factors. The tester takes only the depth bound as input for this analysis.
 
-For any one color class $`C`$, $`\prod_{i\in C}(1-p_i)\ge 1-p`$. Consequently, writing $`S=\sum_i p_i`$, for $`p<1`$,
+For any one color class $`C`$, $`\prod_{i\in C}(1-p_i)\ge 1-p`$. Consequently, writing $`S=\sum_i p_i`$, for $`p\lt 1`$,
 
 ```math
 S\le \chi_h[-\log(1-p)].
@@ -43,7 +43,7 @@ p\ge \frac{\|\mathcal U-\mathcal I\|_\diamond^2}{C_h n}.
 
 Random repetitions amplify the signal when sufficiently many eigenvalue pairs are separated. A fourth-moment bound will quantify that fraction.
 
-For each color let $`W_c`$ count its nonidentity outcomes, adding empty color classes as needed. Hölder's inequality and independence *within* each color give, for $`t\ge 0`$ and $`p<1`$,
+For each color let $`W_c`$ count its nonidentity outcomes, adding empty color classes as needed. Hölder's inequality and independence *within* each color give, for $`t\ge 0`$ and $`p\lt 1`$,
 
 ```math
 \begin{aligned}
@@ -55,7 +55,7 @@ For each color let $`W_c`$ count its nonidentity outcomes, adding empty color cl
 \end{aligned}
 ```
 
-Define $`A_h=3^{\chi_h}-1`$, $`p_*=1/[4(A_h+1)]`$, and assume $`0<p\le p_*`$. At $`t=\log 3`$, the preceding expression is at most $`e^{2A_h p}\le 1+4A_h p`$. Hence, defining
+Define $`A_h=3^{\chi_h}-1`$, $`p_*=1/[4(A_h+1)]`$, and assume $`0\lt p\le p_*`$. At $`t=\log 3`$, the preceding expression is at most $`e^{2A_h p}\le 1+4A_h p`$. Hence, defining
 
 ```math
 F=\sum_{P\ne I}3^{\operatorname{wt}(P)/2}u_P P,

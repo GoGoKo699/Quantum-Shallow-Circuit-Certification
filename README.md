@@ -18,7 +18,7 @@ For fixed $`h`$, the optimal worst-case number of device calls with at most $`L`
 | Calls kept coherent in one run | Total call scale |
 | --- | --- |
 | $`L=1`$ | $`\Theta_h(n/\varepsilon^2)`$ |
-| $`1<L<\sqrt n/\varepsilon`$ | $`\Theta_h(n/(L\varepsilon^2))`$ |
+| $`1\lt L\lt \sqrt n/\varepsilon`$ | $`\Theta_h(n/(L\varepsilon^2))`$ |
 | $`L\ge\sqrt n/\varepsilon`$ | $`\Theta_h(\sqrt n/\varepsilon)`$ |
 
 The [test](science/forward-test.md) needs only forward calls. The [lower bound](science/lower-bound.md) permits inverse and controlled calls, arbitrary quantum operations during a run, and adaptive classical decisions between runs. A run ends with fresh quantum initialization for the next one.

@@ -4,7 +4,7 @@ An unknown device acts on $`n\geq1`$ data qubits by the same unitary $`U`$ on ev
 
 ## Decision task
 
-Write $`\mathcal U(A)=UAU^\dagger`$ and let $`\mathcal I`$ denote the identity channel. For a supplied $`0<\varepsilon\leq1`$, the promises are
+Write $`\mathcal U(A)=UAU^\dagger`$ and let $`\mathcal I`$ denote the identity channel. For a supplied $`0\lt \varepsilon\leq1`$, the promises are
 
 ```math
 H_0:\ \mathcal U=\mathcal I,
