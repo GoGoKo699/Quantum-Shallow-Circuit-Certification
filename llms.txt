@@ -1,0 +1,21 @@
+# Quantum Shallow Circuit Certification
+
+> Optimal forward-only identity certification for an unknown fixed-depth n-qubit unitary, with at most L quantum-coherent device calls per fresh block.
+
+## Read the result
+
+- [README](README.md) — theorem, operational circuit, resource table, and routes.
+- [Scientific account](science/README.md) — proof map and worked example.
+- [Certification model](science/model.md) — stable unitary, any unknown arrangement of layers of disjoint one- and two-qubit gates, unhalved diamond error, classical adaptation across fresh blocks, and hard budgets.
+- [Light cones and spectral moments](science/locality.md) — Pauli-weight distribution, depth-dependent error-to-signal bound, and fourth-moment anticoncentration.
+- [Forward test](science/forward-test.md) — signed Pauli inputs, uncontrolled random forward repetitions, local readout, exact null, and call/gate/width accounting.
+- [Lower bound](science/lower-bound.md) — common signed-rotation family, inverse/controlled access, and capped adaptive transcript proof.
+- [Scope](science/scope.md) — actual tolerance, depth dependence and relative targets.
+- [Related work](science/related-work.md) — primary comparison at the resource and theorem level.
+
+## Study or reproduce
+
+- [Learning route](learning/README.md) — Watrous, the anchor bridge and a single 30-milestone map.
+- [Verification](verification/README.md) — commands and finite scope of the NumPy checks.
+
+The theorem concerns oracle calls to a supplied device, with known single-qubit operations and classical processing accounted for separately. Depth-dependent constants are fixed in the width and error scaling. The witness in the diamond norm may be entangled. The attaining circuit prepares only product inputs.
