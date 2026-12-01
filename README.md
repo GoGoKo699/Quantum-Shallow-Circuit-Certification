@@ -38,7 +38,7 @@ The proof connects worst-case error to a return probability using finite light c
 
 With one independently flipped report per wire, keep the mismatch count or choose a separate measurement basis to retain a signed rotation signal. The [noisy-readout proof](science/noisy-readout.md) gives the sharp fixed-noise cost for product inputs, unchanged forward replays and adaptive local readout. At fixed depth and fixed nonzero detector error below one half, the cost is $`\Theta_{h,q}(n^{3/2}/(K\varepsilon^2))`$ with replay cap $`K\le\lceil\sqrt n/\varepsilon\rceil`$.
 
-Sister project [Noisy Local Certification](https://github.com/GoGoKo699/Noisy-Local-Certification) studies the same detector model for known states. Its exponential copy law for generic targets contrasts with the polynomial call cost for a stable shallow circuit.
+In related work, [Noisy Local Certification](https://github.com/GoGoKo699/Noisy-Local-Certification) studies the same detector model for known states. Its exponential copy law for generic targets contrasts with the polynomial call cost for a stable shallow circuit.
 
 ## Read and check
 
